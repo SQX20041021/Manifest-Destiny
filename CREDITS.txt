@@ -1,0 +1,157 @@
+昭昭天命 / Manifest Destiny — 原创策略游戏原型 v0.3
+
+Runtime: Godot 4.5.1 / GDScript / OpenGL Compatibility.
+Source project: project.godot
+Windows executable: build/ManifestDestiny.exe
+
+Gameplay research (current stable Victoria 3 1.15.1, 2026-11-11):
+Victoria 3 official introduction:
+https://www.paradoxinteractive.com/games/victoria-3/about
+Victoria 3 beginner's guide:
+https://vic3.paradoxwikis.com/Beginner%27s_guide
+Patch 1.15 (war support, copper, cold, naval):
+https://vic3.paradoxwikis.com/Patch_1.15
+World market / trade centers:
+https://vic3.paradoxwikis.com/Market
+Victoria 3 and Paradox are trademarks of their respective owners.
+This is an original, unofficial prototype, not a clone or an official product.
+No Victoria 3 source code, game files, or artwork is included.
+
+Scope and historical context:
+Ten playable nations (USA, GBR, FRA, PRU, AUS, RUS, CHI, JAP, MEX, BRA), starting 1 January 1836.
+Global map: 346 polities/territories, 475 regions, 48 cities.
+Implemented: world market with automatic trade and tariffs, private ownership and investment,
+production methods, companies, interest groups and political movements, legislative amendments,
+technology, diplomatic plays, mobilization, naval blockade, war support (0-100%) and mid-war
+goal enforcement, cold/season effects, copper. These are simplified original models inspired by
+Victoria 3, not its exact formulas.
+The title references a historical expansionist ideology; it does not endorse colonization,
+forced displacement, slavery, or treating Indigenous homelands as empty territory.
+
+Historical map data (GPL-3.0):
+The world atlas derives from historical-basemaps by André Ourednik and contributors
+(https://github.com/aourednik/historical-basemaps), licensed GPL-3.0, with Natural Earth
+(public domain) and US Census cartographic boundaries. The full GPL-3.0 text and source
+attribution are preserved in assets/data/world_license.txt; scope, corrections and limitations
+are documented in assets/data/world_notes.txt. 1836 ownership is an approximate gameplay
+scenario (independent Belgium, restricted 1832 Greece, Latin American successor states,
+separate Texas, Mexican western territories, Qing Outer Manchuria, fragmented Prussia,
+Company India vs princely states, distinct colonial subjects and Indigenous communities).
+It is NOT an exact historical survey or a statement of modern sovereignty. Population, GDP,
+prestige, literacy, army and navy are gameplay placeholders, not census or economic research.
+The legacy US state subdivisions and map_attribution.txt (ISC) remain for the US region layer.
+
+Art:
+Original generated historical harbor illustration, not an archival photograph.
+Generation brief: New York harbor around 1836, sailing ships, early paddle steamer,
+brick textile mills, atmospheric nineteenth-century oil painting, muted Prussian blue
+and warm sunlight; no text, trademarks, or modern buildings.
+World atlas, paper grain and interface symbols: original procedural graphics.
+
+UI art (assets/ui/, full attribution in assets/ui/LICENSES.txt):
+- Kenney "Fantasy UI Borders" and "Game Icons" — CC0 (https://kenney.nl). Ornate brass
+  panel/button 9-slice frames, divider, corner flourish, and the "people" icon.
+- game-icons.net — CC-BY 3.0 (https://game-icons.net), icons by Lorc and Delapouite
+  (factory, mine, wheat, ship, sword, shield, crown, coin, scroll, book, globe, gear,
+  flag, tree, rail, cannon, bank, scales, newspaper, spyglass, anvil, anchor, treasury).
+  White-on-transparent PNGs tinted in engine. See assets/ui/manifest.json for per-icon credit.
+
+Map state granularity:
+State-level regions approximate Victoria 3's state-region design using Natural Earth
+admin-1 (public domain) intersected with the 1836 historical ownership layer. This is NOT
+Paradox's proprietary province map; internal boundaries and some names (e.g. modern Chinese
+province names) are approximations. See assets/data/world_notes.txt.
+
+Fonts:
+Noto Sans SC and Noto Serif SC, static instances and Latin subset derived from
+openly licensed variable fonts. Copyright 2014-2021 Adobe, with Reserved Font Name 'Source'.
+SIL Open Font License, Version 1.1, 26 February 2007.
+No proprietary Windows fonts are redistributed.
+
+SIL OPEN FONT LICENSE Version 1.1
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide development of
+collaborative font projects, to support the font creation efforts of academic and
+linguistic communities, and to provide a free and open framework in which fonts
+may be shared and improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and redistributed
+freely as long as they are not sold by themselves. The fonts, including any
+derivative works, can be bundled, embedded, redistributed and/or sold with any
+software provided that any reserved names are not used by derivative works. The
+fonts and derivatives, however, cannot be released under any other type of license.
+The requirement for fonts to remain under this license does not apply to any
+document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright Holder(s)
+under this license and clearly marked as such. This may include source files,
+build scripts and documentation.
+"Reserved Font Name" refers to any names specified as such after the copyright statement(s).
+"Original Version" refers to the collection of Font Software components as distributed
+by the Copyright Holder(s).
+"Modified Version" refers to any derivative made by adding to, deleting, or substituting
+-- in part or in whole -- any of the components of the Original Version, by changing
+formats or by porting the Font Software to a new environment.
+"Author" refers to any designer, engineer, programmer, technical writer or other person
+who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining a copy of the
+Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell
+modified and unmodified copies of the Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in Original or
+Modified Versions, may be sold by itself.
+2) Original or Modified Versions of the Font Software may be bundled, redistributed
+and/or sold with any software, provided that each copy contains the above copyright
+notice and this license. These can be included either as stand-alone text files,
+human-readable headers or in the appropriate machine-readable metadata fields within
+text or binary files as long as those fields can be easily viewed by the user.
+3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless
+explicit written permission is granted by the corresponding Copyright Holder. This
+restriction only applies to the primary font name as presented to the users.
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall
+not be used to promote, endorse or advertise any Modified Version, except to
+acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or
+with their explicit written permission.
+5) The Font Software, modified or unmodified, in part or in whole, must be distributed
+entirely under this license, and must not be distributed under any other license.
+The requirement for fonts to remain under this license does not apply to any
+document created using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR
+OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR
+CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS
+IN THE FONT SOFTWARE.
+
+Godot Engine license (MIT):
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in the
+Software without restriction, including without limitation the rights to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

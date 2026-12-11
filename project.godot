@@ -1,0 +1,36 @@
+config_version=5
+
+[application]
+config/name="昭昭天命 · Manifest Destiny"
+config/description="1836年全球工业时代大战略原型"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://assets/ui/game_logo.png"
+config/windows_native_icon="res://assets/icon.ico"
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=1000
+; 3 = WINDOW_MODE_FULLSCREEN（打开游戏即全屏，可用 Alt+Enter 退出）
+window/mode=3
+window/size/window_width_override=1440
+window/size/window_height_override=900
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
+environment/ssao/quality=0
+environment/ssao/half_size=true
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/screen_space_aa=1
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=2
+environment/defaults/default_clear_color=Color(0.06, 0.1, 0.12, 1)
+
+[gui]
+theme/default_font_multichannel_signed_distance_field=true

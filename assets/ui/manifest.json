@@ -1,0 +1,1124 @@
+{
+  "generated_by": "tools/fetch_ui.py",
+  "engine": "Godot 4 (NinePatchRect / TextureRect / TextureButton)",
+  "palette": {
+    "brass": "#c5a56a",
+    "brass_highlight": "#d8bc8a",
+    "brass_shadow": "#a8874f"
+  },
+  "files": {
+    "panel_frame.png": {
+      "file": "panel_frame.png",
+      "size": [
+        256,
+        256
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural filigree panel frame"
+      },
+      "ninepatch_margin": {
+        "left": 36,
+        "top": 36,
+        "right": 36,
+        "bottom": 36
+      },
+      "notes": "Thin aged-gold double-line Victorian filigree frame, transparent interior."
+    },
+    "panel_frame_dark.png": {
+      "file": "panel_frame_dark.png",
+      "size": [
+        256,
+        256
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural slate panel frame"
+      },
+      "ninepatch_margin": {
+        "left": 36,
+        "top": 36,
+        "right": 36,
+        "bottom": 36
+      },
+      "notes": "Neutral charcoal-slate textured fill with thin aged-gold filigree frame."
+    },
+    "card_frame.png": {
+      "file": "card_frame.png",
+      "size": [
+        128,
+        128
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural fine card frame"
+      },
+      "ninepatch_margin": {
+        "left": 20,
+        "top": 20,
+        "right": 20,
+        "bottom": 20
+      },
+      "notes": "Restrained thin aged-gold border with subtle corner curls, transparent center."
+    },
+    "button_normal.png": {
+      "file": "button_normal.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Filled grained forest-green/bronze beveled button."
+    },
+    "button_hover.png": {
+      "file": "button_hover.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Filled grained forest-green/bronze beveled button."
+    },
+    "button_pressed.png": {
+      "file": "button_pressed.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Filled grained forest-green/bronze beveled button."
+    },
+    "button_active.png": {
+      "file": "button_active.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Filled grained forest-green/bronze beveled button."
+    },
+    "button_secondary.png": {
+      "file": "button_secondary.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Filled dark slate-teal wood-grain secondary button."
+    },
+    "button_secondary_hover.png": {
+      "file": "button_secondary_hover.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Filled dark slate-teal wood-grain secondary button."
+    },
+    "button_disabled.png": {
+      "file": "button_disabled.png",
+      "size": [
+        128,
+        44
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural timber plate button"
+      },
+      "ninepatch_margin": {
+        "left": 14,
+        "top": 14,
+        "right": 14,
+        "bottom": 14
+      },
+      "notes": "Recessed charcoal disabled button."
+    },
+    "button_primary.png": {
+      "file": "button_primary.png",
+      "size": [
+        160,
+        48
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural hero brass-scroll button"
+      },
+      "ninepatch_margin": {
+        "left": 24,
+        "top": 16,
+        "right": 24,
+        "bottom": 16
+      },
+      "notes": "Primary CTA wood-grain button framed with sculpted gold corner scrolls."
+    },
+    "button_primary_hover.png": {
+      "file": "button_primary_hover.png",
+      "size": [
+        160,
+        48
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural hero brass-scroll button"
+      },
+      "ninepatch_margin": {
+        "left": 24,
+        "top": 16,
+        "right": 24,
+        "bottom": 16
+      },
+      "notes": "Primary CTA wood-grain button framed with sculpted gold corner scrolls."
+    },
+    "divider.png": {
+      "file": "divider.png",
+      "size": [
+        256,
+        16
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural tapered brass rule"
+      },
+      "ninepatch_margin": {
+        "left": 24,
+        "top": 6,
+        "right": 24,
+        "bottom": 6
+      },
+      "notes": "Tapered aged-gold hairline rule divider."
+    },
+    "divider_ornament.png": {
+      "file": "divider_ornament.png",
+      "size": [
+        96,
+        20
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural gold scroll ornament"
+      },
+      "notes": "Uncropped center scroll filigree drawn unstretched at divider midpoint."
+    },
+    "corner.png": {
+      "file": "corner.png",
+      "size": [
+        96,
+        96
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "procedural Victorian scroll corner"
+      },
+      "notes": "Decorative corner flourish overlay; not a 9-slice."
+    },
+    "icons/alert.png": {
+      "file": "icons/alert.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "bell-shield",
+        "url": "https://game-icons.net/1x1/lorc/originals/bell-shield.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/anchor.png": {
+      "file": "icons/anchor.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "anchor",
+        "url": "https://game-icons.net/1x1/lorc/originals/anchor.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/anvil.png": {
+      "file": "icons/anvil.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "anvil",
+        "url": "https://game-icons.net/1x1/lorc/originals/anvil.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/bank.png": {
+      "file": "icons/bank.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "bank",
+        "url": "https://game-icons.net/1x1/delapouite/originals/bank.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/book.png": {
+      "file": "icons/book.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "open-book",
+        "url": "https://game-icons.net/1x1/lorc/originals/open-book.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/cannon.png": {
+      "file": "icons/cannon.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "cannon",
+        "url": "https://game-icons.net/1x1/lorc/originals/cannon.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/clockwork.png": {
+      "file": "icons/clockwork.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "github.com/game-icons/icons",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "clockwork",
+        "url": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/clockwork.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/coin.png": {
+      "file": "icons/coin.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "coins",
+        "url": "https://game-icons.net/1x1/delapouite/originals/coins.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/compass.png": {
+      "file": "icons/compass.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "compass",
+        "url": "https://game-icons.net/1x1/lorc/originals/compass.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/crown.png": {
+      "file": "icons/crown.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "imperial-crown",
+        "url": "https://game-icons.net/1x1/delapouite/originals/imperial-crown.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/diploma.png": {
+      "file": "icons/diploma.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "github.com/game-icons/icons",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "diploma",
+        "url": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/diploma.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/factory.png": {
+      "file": "icons/factory.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "factory",
+        "url": "https://game-icons.net/1x1/delapouite/originals/factory.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/farm.png": {
+      "file": "icons/farm.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "barn",
+        "url": "https://game-icons.net/1x1/delapouite/originals/barn.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/flag.png": {
+      "file": "icons/flag.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "flying-flag",
+        "url": "https://game-icons.net/1x1/lorc/originals/flying-flag.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/gear.png": {
+      "file": "icons/gear.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "cog",
+        "url": "https://game-icons.net/1x1/lorc/originals/cog.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/globe.png": {
+      "file": "icons/globe.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "earth-africa-europe",
+        "url": "https://game-icons.net/1x1/delapouite/originals/earth-africa-europe.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/hammer.png": {
+      "file": "icons/hammer.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "gear-hammer",
+        "url": "https://game-icons.net/1x1/lorc/originals/gear-hammer.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/laurel.png": {
+      "file": "icons/laurel.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "laurel-crown",
+        "url": "https://game-icons.net/1x1/lorc/originals/laurel-crown.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/lock.png": {
+      "file": "icons/lock.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "padlock",
+        "url": "https://game-icons.net/1x1/lorc/originals/padlock.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/medal.png": {
+      "file": "icons/medal.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "github.com/game-icons/icons",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "medal",
+        "url": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/medal.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/mine.png": {
+      "file": "icons/mine.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "mine-wagon",
+        "url": "https://game-icons.net/1x1/delapouite/originals/mine-wagon.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/newspaper.png": {
+      "file": "icons/newspaper.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "newspaper",
+        "url": "https://game-icons.net/1x1/delapouite/originals/newspaper.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/people.png": {
+      "file": "icons/people.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "Kenney Game Icons",
+        "license": "CC0",
+        "author": "Kenney",
+        "original": "massiveMultiplayer",
+        "url": "https://kenney.nl/assets/game-icons"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/quill.png": {
+      "file": "icons/quill.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "github.com/game-icons/icons",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "quill-ink",
+        "url": "https://raw.githubusercontent.com/game-icons/icons/master/lorc/quill-ink.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/rail.png": {
+      "file": "icons/rail.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "steam-locomotive",
+        "url": "https://game-icons.net/1x1/delapouite/originals/steam-locomotive.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/sail_ship.png": {
+      "file": "icons/sail_ship.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "galleon",
+        "url": "https://game-icons.net/1x1/lorc/originals/galleon.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/scales.png": {
+      "file": "icons/scales.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "scales",
+        "url": "https://game-icons.net/1x1/lorc/originals/scales.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/scroll.png": {
+      "file": "icons/scroll.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "scroll-unfurled",
+        "url": "https://game-icons.net/1x1/lorc/originals/scroll-unfurled.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/shield.png": {
+      "file": "icons/shield.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "bordered-shield",
+        "url": "https://game-icons.net/1x1/lorc/originals/bordered-shield.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/ship.png": {
+      "file": "icons/ship.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "paddle-steamer",
+        "url": "https://game-icons.net/1x1/delapouite/originals/paddle-steamer.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/spyglass.png": {
+      "file": "icons/spyglass.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "spyglass",
+        "url": "https://game-icons.net/1x1/lorc/originals/spyglass.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/sword.png": {
+      "file": "icons/sword.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "broadsword",
+        "url": "https://game-icons.net/1x1/lorc/originals/broadsword.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/treasury.png": {
+      "file": "icons/treasury.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "gold-stack",
+        "url": "https://game-icons.net/1x1/delapouite/originals/gold-stack.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/tree.png": {
+      "file": "icons/tree.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "oak",
+        "url": "https://game-icons.net/1x1/lorc/originals/oak.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/trophy.png": {
+      "file": "icons/trophy.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "github.com/game-icons/icons",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "laurels-trophy",
+        "url": "https://raw.githubusercontent.com/game-icons/icons/master/delapouite/laurels-trophy.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/wheat.png": {
+      "file": "icons/wheat.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "wheat",
+        "url": "https://game-icons.net/1x1/lorc/originals/wheat.html"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "chip_frame.png": {
+      "file": "chip_frame.png",
+      "size": [
+        96,
+        64
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "chamfered charcoal slate metric plaque"
+      },
+      "ninepatch_margin": {
+        "left": 16,
+        "top": 14,
+        "right": 16,
+        "bottom": 14
+      },
+      "notes": "Charcoal-slate metric plaque with brass chamfer rim. NinePatchRect."
+    },
+    "entry_bg.png": {
+      "file": "entry_bg.png",
+      "size": [
+        96,
+        64
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "chamfered slate entry plate"
+      },
+      "ninepatch_margin": {
+        "left": 16,
+        "top": 14,
+        "right": 16,
+        "bottom": 14
+      },
+      "notes": "Beveled slate-charcoal entry plate for cards and rows."
+    },
+    "entry_bg_dark.png": {
+      "file": "entry_bg_dark.png",
+      "size": [
+        96,
+        64
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "dark recessed slate entry plate"
+      },
+      "ninepatch_margin": {
+        "left": 16,
+        "top": 14,
+        "right": 16,
+        "bottom": 14
+      },
+      "notes": "Recessed dark charcoal plate for inset blocks and sub-rows."
+    },
+    "header_frame.png": {
+      "file": "header_frame.png",
+      "size": [
+        320,
+        52
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "arched filigree header with medallion sockets"
+      },
+      "ninepatch_margin": {
+        "left": 64,
+        "top": 14,
+        "right": 64,
+        "bottom": 14
+      },
+      "notes": "Ornate arched header frame with transparent damask center and twin circular sockets. NinePatchRect."
+    },
+    "header_pattern.png": {
+      "file": "header_pattern.png",
+      "size": [
+        128,
+        128
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "seamless botanical acanthus damask pattern"
+      },
+      "notes": "Tileable subtle damask filigree overlay for drawer and modal headers."
+    },
+    "round_button_wood.png": {
+      "file": "round_button_wood.png",
+      "size": [
+        72,
+        72
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "circular green wood medallion"
+      },
+      "notes": "Circular grained forest-green wood medallion button."
+    },
+    "round_button_wood_hover.png": {
+      "file": "round_button_wood_hover.png",
+      "size": [
+        72,
+        72
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "lit circular green wood medallion"
+      },
+      "notes": "Illuminated gold-rimmed hover state for circular wood medallion."
+    },
+    "close_button.png": {
+      "file": "close_button.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "wax/bronze close medallion"
+      },
+      "notes": "Sculpted circular close medallion button for header sockets."
+    },
+    "paper_card.png": {
+      "file": "paper_card.png",
+      "size": [
+        160,
+        160
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "deckled vellum parchment card"
+      },
+      "ninepatch_margin": {
+        "left": 24,
+        "top": 24,
+        "right": 24,
+        "bottom": 24
+      },
+      "notes": "Ragged-edge antique parchment card for narrative events and chronicle."
+    },
+    "divider_fade.png": {
+      "file": "divider_fade.png",
+      "size": [
+        192,
+        16
+      ],
+      "source": {
+        "pack": "Manifest Destiny Procedural UI",
+        "license": "CC0",
+        "sprite": "tapered brass fade rule"
+      },
+      "ninepatch_margin": {
+        "left": 32,
+        "top": 6,
+        "right": 32,
+        "bottom": 6
+      },
+      "notes": "Tapered diamond-finial brass rule divider fading softly at edges."
+    },
+    "icons/law.png": {
+      "file": "icons/law.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net (GitHub game-icons/icons)",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "banging-gavel",
+        "url": "https://github.com/game-icons/icons/blob/master/delapouite/banging-gavel.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/warning.png": {
+      "file": "icons/warning.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net (GitHub game-icons/icons)",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "hazard-sign",
+        "url": "https://github.com/game-icons/icons/blob/master/lorc/hazard-sign.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/wax_seal.png": {
+      "file": "icons/wax_seal.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net (GitHub game-icons/icons)",
+        "license": "CC-BY-3.0",
+        "author": "Lorc",
+        "original": "wax-seal",
+        "url": "https://github.com/game-icons/icons/blob/master/lorc/wax-seal.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/congress.png": {
+      "file": "icons/congress.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net (GitHub game-icons/icons)",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "congress",
+        "url": "https://github.com/game-icons/icons/blob/master/delapouite/congress.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/banknote.png": {
+      "file": "icons/banknote.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net (GitHub game-icons/icons)",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "banknote",
+        "url": "https://github.com/game-icons/icons/blob/master/delapouite/banknote.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    },
+    "icons/liberty.png": {
+      "file": "icons/liberty.png",
+      "size": [
+        64,
+        64
+      ],
+      "source": {
+        "pack": "game-icons.net (GitHub game-icons/icons)",
+        "license": "CC-BY-3.0",
+        "author": "Delapouite",
+        "original": "liberty-wing",
+        "url": "https://github.com/game-icons/icons/blob/master/delapouite/liberty-wing.svg"
+      },
+      "notes": "White on transparent; tint in engine."
+    }
+  },
+  "icon_map": {
+    "alert": "icons/alert.png",
+    "anchor": "icons/anchor.png",
+    "anvil": "icons/anvil.png",
+    "bank": "icons/bank.png",
+    "banknote": "icons/banknote.png",
+    "book": "icons/book.png",
+    "cannon": "icons/cannon.png",
+    "clockwork": "icons/clockwork.png",
+    "coin": "icons/coin.png",
+    "compass": "icons/compass.png",
+    "congress": "icons/congress.png",
+    "crown": "icons/crown.png",
+    "diploma": "icons/diploma.png",
+    "factory": "icons/factory.png",
+    "farm": "icons/farm.png",
+    "flag": "icons/flag.png",
+    "gear": "icons/gear.png",
+    "globe": "icons/globe.png",
+    "hammer": "icons/hammer.png",
+    "laurel": "icons/laurel.png",
+    "law": "icons/law.png",
+    "liberty": "icons/liberty.png",
+    "lock": "icons/lock.png",
+    "medal": "icons/medal.png",
+    "mine": "icons/mine.png",
+    "newspaper": "icons/newspaper.png",
+    "people": "icons/people.png",
+    "quill": "icons/quill.png",
+    "rail": "icons/rail.png",
+    "sail_ship": "icons/sail_ship.png",
+    "scales": "icons/scales.png",
+    "scroll": "icons/scroll.png",
+    "shield": "icons/shield.png",
+    "ship": "icons/ship.png",
+    "spyglass": "icons/spyglass.png",
+    "sword": "icons/sword.png",
+    "treasury": "icons/treasury.png",
+    "tree": "icons/tree.png",
+    "trophy": "icons/trophy.png",
+    "warning": "icons/warning.png",
+    "wax_seal": "icons/wax_seal.png",
+    "wheat": "icons/wheat.png"
+  }
+}

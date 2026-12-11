@@ -1,0 +1,5 @@
+World Baseline: 1836 (449 nations & polities, 1198 state regions)
+Playable Sovereign / Subject / Colonial States: 291
+Decentralized Polities: 158
+Projection: Isotropic Planar 8192x3616, Extent [-180.0, -79.453125, 180.0, 79.453125]
+Vector Geometry Vertex Count: 210898 (Zero-Overlap Validated Coverage)

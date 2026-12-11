@@ -1,0 +1,67 @@
+Manifest Destiny — map data attribution / 地图数据来源
+
+world-atlas@2 / countries-110m.json and us-atlas@3 / states-10m.json
+Atlas packages and conversion work by Mike Bostock; packages licensed ISC.
+world-atlas: https://github.com/topojson/world-atlas
+us-atlas: https://github.com/topojson/us-atlas
+World geometry: Natural Earth 1:110m administrative boundaries; public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+US geometry: U.S. Census Bureau cartographic boundary files (2017), 1:10m.
+U.S. federal government geographic source data are public domain.
+https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html
+Original TopoJSON responses are preserved unchanged in tools/cache.
+
+Downloads (SHA-256 of preserved originals):
+https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json
+  countries-110m.json: 2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8
+https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json
+  states-10m.json: d76b391ccfa8bff601d51e3e3da5d43a89fa46cd5caca72ce731b383be5596d0
+
+Scenario limitations / 剧本说明：
+1836-themed ownership is an approximate gameplay scenario, NOT a precise historical claim.
+Modern state subdivisions are reused. West Virginia is dissolved into VA; ND and SD into DA.
+DA is a scenario identifier, not a modern USPS code. NE means Nebraska, not New England.
+Alaska, Hawaii, Washington DC and overseas territories are omitted.
+All remaining eastern states, including MO, AR, LA, IA, MN and WI, belong to USA for gameplay.
+California/Nevada/Utah/Arizona/New Mexico: MEX; Texas: TEX; WA/OR/ID: OREGON.
+MT/WY/CO/DA/NE/KS/OK: NATIVE, a simplified grouping of distinct Indigenous peoples.
+Canadian, Mexican, Cuban and Hispaniolan background outlines use modern world geography.
+Haiti and the Dominican area are neutral backdrops; their modern division is anachronistic in 1836.
+Chinese owner labels (owner values in map.json remain stable machine-readable codes):
+  USA: 美利坚合众国
+  TEX: 得克萨斯共和国
+  MEX: 墨西哥
+  OREGON: 俄勒冈地区
+  NATIVE: 原住民地区
+  GBR: 大英帝国
+  ESP: 西班牙
+  NEUTRAL: 中立地区
+Population values are in MILLIONS, approximate gameplay estimates, not exact census counts.
+USA rough 1830s state weights are normalized to 15.100000m in total; VA includes WV.
+Anchor weights before normalization: NY 2.2m, PA 1.5m, VA+WV 1.2m, OH 1.3m, MA 0.65m.
+Other territory populations are rough scenario estimates, not reliable Indigenous census estimates.
+Resources and Chinese terrain descriptions are simplified qualitative gameplay attributes.
+
+Geometry: geographic [longitude, latitude] in degrees, closed exterior rings, holes ignored.
+Ignoring lake holes fills some lake interiors. Tiny offshore islands may be omitted as whole rings.
+Whole rings outside [-134,-52] longitude / [10,65] latitude are removed by bounding-box test.
+Intersecting rings are kept COMPLETE; some Canada/Mexico points extend beyond the viewport.
+The renderer should clip at viewport edges; no vertex-wise geographic clipping is performed.
+Label centers lie inside the largest retained polygon (area centroid or interior scanline fallback).
+Shared topology arcs are simplified once, preserving common state boundary coordinates.
+RDP tolerances: states 0.031250 degrees; countries 0.025000 degrees.
+Budgets: at most 250 vertices per region and 1500 per background country, including closing points.
+
+ISC License (atlas packages)
+Copyright 2013-2019 Michael Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without
+fee is hereby granted, provided that the above copyright notice and this permission notice appear
+in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS
+SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL
+THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT,
+NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+OF THIS SOFTWARE.

@@ -1,0 +1,35 @@
+# ---- Godot 编辑器缓存 / 导入产物 ----
+.godot/
+*.translation
+
+# ---- 本地工具沙箱（godot-cpp、mingw、agent 记忆等，全部可重建）----
+.tools/
+.workbuddy/
+
+# ---- 构建产物 ----
+build/
+*.exp
+*.lib
+*.pdb
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- 下载源数据集（Natural Earth / historical-basemaps / 图标包，由 tools/*.py 重新拉取）----
+tools/cache/
+
+# ---- 可重新生成的世界数据 ----
+# 重建顺序见 README：tools/build_world.py -> build_stage2_terrain.py -> build_stage3_forests.py ...
+assets/terrain/
+assets/fonts/
+assets/world_atlas.png
+assets/world_atlas.png.import
+assets/world_dem.png
+assets/world_dem.png.import
+assets/world_forests.bin
+assets/world_forests_lod1.bin
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db

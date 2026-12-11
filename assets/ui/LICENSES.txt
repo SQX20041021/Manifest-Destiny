@@ -1,0 +1,81 @@
+UI ART ASSETS - LICENSES AND ATTRIBUTION
+========================================
+
+1) Kenney - "Game Icons" (CC0 1.0 Universal)
+   https://kenney.nl/assets/game-icons
+   License: Creative Commons Zero (CC0)
+   http://creativecommons.org/publicdomain/zero/1.0/
+   Used for: icons/people.png (source sprite "massiveMultiplayer", white).
+
+2) game-icons.net - CC-BY 3.0
+   https://game-icons.net
+   License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+   http://creativecommons.org/licenses/by/3.0/
+   Full license text: https://creativecommons.org/licenses/by/3.0/legalcode
+   Icons made by the following authors (per-icon credit also in manifest.json):
+
+   Icons made by Delapouite:
+     - bank ("bank")
+     - coin ("coins")
+     - crown ("imperial-crown")
+     - factory ("factory")
+     - farm ("barn")
+     - globe ("earth-africa-europe")
+     - mine ("mine-wagon")
+     - newspaper ("newspaper")
+     - rail ("steam-locomotive")
+     - ship ("paddle-steamer")
+     - treasury ("gold-stack")
+
+   Icons made by Lorc:
+     - alert ("bell-shield")
+     - anchor ("anchor")
+     - anvil ("anvil")
+     - book ("open-book")
+     - cannon ("cannon")
+     - compass ("compass")
+     - flag ("flying-flag")
+     - gear ("cog")
+     - hammer ("gear-hammer")
+     - laurel ("laurel-crown")
+     - lock ("padlock")
+     - sail_ship ("galleon")
+     - scales ("scales")
+     - scroll ("scroll-unfurled")
+     - shield ("bordered-shield")
+     - spyglass ("spyglass")
+     - sword ("broadsword")
+     - tree ("oak")
+     - wheat ("wheat")
+
+   GitHub raw SVG (Lorc): clockwork ("clockwork") - CC-BY 3.0
+
+   GitHub raw SVG (Delapouite): diploma ("diploma") - CC-BY 3.0
+
+   GitHub raw SVG (Lorc): medal ("medal") - CC-BY 3.0
+
+   GitHub raw SVG (Lorc): quill ("quill-ink") - CC-BY 3.0
+
+   GitHub raw SVG (Delapouite): trophy ("laurels-trophy") - CC-BY 3.0
+
+   Attribution requirement (CC BY 3.0): keep this file with the assets and
+   credit "Icons made by {author}" (Lorc / Delapouite, https://game-icons.net)
+   in the game's credits screen or documentation.
+
+3) Original Procedural Victorian UI Art (CC0 1.0 Universal)
+   Generated procedurally via SVG + mathematical texture synthesis in tools/fetch_ui.py
+   exclusively for Manifest Destiny.
+   Used for: panel_frame.png, panel_frame_dark.png, card_frame.png, entry_bg.png,
+   entry_bg_dark.png, header_frame.png, header_pattern.png, divider.png,
+   divider_ornament.png, divider_fade.png, corner.png, chip_frame.png,
+   button_normal.png, button_hover.png, button_pressed.png, button_active.png,
+   button_secondary.png, button_secondary_hover.png, button_primary.png,
+   button_primary_hover.png, button_disabled.png, round_button_wood.png,
+   round_button_wood_hover.png, close_button.png, paper_card.png.
+
+No other third-party material is included in assets/ui.
+
+------------------------------------------------------------------------
+Procedural Victorian UI & GitHub SVG Vector Icons:
+- All UI frames, buttons, medallions, damask pattern, dividers, and parchment cards: Original procedural SVG/raster art in tools/fetch_ui.py (CC0 1.0)
+- icons/{law,warning,wax_seal,congress,banknote,liberty}.png: game-icons/icons on GitHub (CC BY 3.0; Delapouite, Lorc)
